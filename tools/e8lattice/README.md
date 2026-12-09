@@ -46,7 +46,7 @@ Rotation alone more than halves RTN int2's error. Weight error is near-constant 
 24–28% of 8-vectors fall outside the k=16 codebook and take the brute-force path. That only costs quantizer
 time; the result is still the exact nearest codebook point.
 
-C++ kernel vs numpy reference: relative error 1e-7 on all 15 tested layers × k (PASS). Latency, from one
+C++ kernel vs numpy reference: relative error about 1e-7 on all 15 layer × k combinations tested (PASS). Latency, from one
 x86_64 VM run, 1 thread, `-O3`, scalar code, batch 1 GEMV, median of 7:
 
 | shape | E8 k=16 | E8 k=12 | E8 k=8 | fp32 | int4 g128 | weight bytes E8 k=16 vs fp32 |
